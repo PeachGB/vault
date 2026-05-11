@@ -1,0 +1,9 @@
+use anchor_lang::error_code;
+
+#[error_code]
+pub enum Error {
+    #[msg("INTEGER OVERFLOW")]
+    Overflow,
+    #[msg("INVALID AMOUNT")]
+    InvalidAmount,
+}
