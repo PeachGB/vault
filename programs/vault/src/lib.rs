@@ -23,3 +23,6 @@ mod vault {
         instructions::withdraw(ctx, amount)
     }
 }
+
+#[cfg(test)]
+mod tests;
