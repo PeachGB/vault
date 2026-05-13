@@ -27,15 +27,7 @@ It stores SPL tokens in a vault ATA controlled by a PDA (`vault_state`) and trac
 - Rust + Cargo
 - Solana CLI
 - Anchor CLI (`avm` recommended)
-- Node.js (for TypeScript tests)
 
-## Setup
-
-```bash
-git clone <your-repo-url>
-cd vault
-npm install
-```
 
 ## Build
 
@@ -46,32 +38,7 @@ anchor build
 ## Test
 
 ```bash
-anchor test
+cargo test -- --nocapture
 ```
 
 `Anchor.toml` currently points provider cluster to **devnet**.
-
-## Project structure
-
-```text
-app/                      # Simple React frontend scaffold
-programs/vault/src/
-  lib.rs                  # Program entrypoints
-  instructions/
-    initialize.rs
-    deposit.rs
-    withdraw.rs
-  state/
-    vault_state.rs
-  errors.rs
-```
-
-## Frontend scaffold
-
-```bash
-cd app
-npm install
-npm run dev
-```
-
-The frontend currently includes placeholder handlers for `initialize`, `deposit`, and `withdraw` in `app/src/lib/vaultClient.ts`.
